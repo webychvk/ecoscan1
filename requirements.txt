@@ -1,0 +1,8 @@
+pydantic>=2
+pillow
+anthropic          # for Claude
+openai             # for Gemini, Ollama, OpenAI and other OpenAI-compatible servers
+pytesseract        # optional: OCR cross-check for bills (also install the Tesseract program)
+pytest             # optional: run the tests
+
+streamlit>=1.36
